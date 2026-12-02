@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am learning some programming, coding and scripting basics to further my further my skills and have a more holistic understanding of technology
 <!--
 **AnthonyA034/AnthonyA034** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
